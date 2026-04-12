@@ -15,7 +15,7 @@ Builder of [ArcReel](https://github.com/ArcReel/ArcReel) — an open-source AI v
 ![OpenAI](https://img.shields.io/badge/OpenAI-000000?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-886FBF?style=flat-square&logo=googlegemini&logoColor=white)
 ![Grok](https://img.shields.io/badge/Grok-1DA1F2?style=flat-square&logo=x&logoColor=white)
-![volcengine Ark](https://img.shields.io/badge/Volcano_Ark-3370FF?style=flat-square&logo=bytedance&logoColor=white)
+![Volcengine Ark](https://img.shields.io/badge/Volcengine_Ark-3370FF?style=flat-square&logo=bytedance&logoColor=white)
 
 **Backend**
 
